@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>یدک‌چی | فروشگاه لوازم یدکی خودرو</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- نوار بالایی -->
+
+<div class="topbar">
+    <span>🚚 ارسال به سراسر کشور</span>
+    <span>☎ پشتیبانی: ۰۲۱-۱۲۳۴۵۶۷۸</span>
+    <span>فروشگاه تخصصی لوازم یدکی خودرو</span>
+</div>
+
+<!-- هدر -->
+
+<header class="header">
+
+    <a href="index.html" class="logo">
+        <div class="logo-icon">⚙</div>
+        <div>
+            <strong>یدک‌چی</strong>
+            <small>فروشگاه لوازم یدکی خودرو</small>
+        </div>
+    </a>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="جستجوی محصول... مثل شمع یا تسمه تایم"
+        >
+        <button onclick="searchProducts()">🔍</button>
+    </div>
+
+    <div class="header-actions">
+        <a href="about.html">درباره ما</a>
+        <button class="cart-button" onclick="showCart()">
+            🛒 سبد خرید
+            <span id="cartCount">۰</span>
+        </button>
+    </div>
+
+</header>
+
+<!-- بنر اصلی -->
+
+<section class="hero">
+
+    <div class="hero-text">
+        <span class="hero-tag">فروشگاه تخصصی قطعات خودرو</span>
+
+        <h1>
+            یدک‌چی؛
+            <span>همراه مطمئن</span>
+            خودروی شما
+        </h1>
+
+        <p>
+            قطعات باکیفیت، انتخاب آسان و خرید مطمئن
+            برای خودروی شما.
+        </p>
+
+        <a href="#products" class="main-button">
+            مشاهده محصولات
+            <span>←</span>
+        </a>
+
+        <div class="hero-features">
+            <span>✓ تنوع محصولات</span>
+            <span>✓ خرید آسان</span>
+            <span>✓ پشتیبانی مشتریان</span>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-circle"></div>
+
+        <img
+            src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85"
+            alt="خودروی آبی"
+        >
+
+        <div class="floating-label">
+            <span>قطعات خودرو</span>
+            <strong>یدک‌چی</strong>
+        </div>
+    </div>
+
+</section>
+
+<!-- دسته بندی -->
+
+<section class="categories section">
+
+    <div class="section-title">
+        <span>دسته‌بندی</span>
+        <h2>قطعات مورد نیاز خودت رو پیدا کن</h2>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#products" class="category">
+            <div class="category-icon">⚙</div>
+            <h3>کیت تسمه تایم</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <div class="category-icon">🔩</div>
+            <h3>شمع خودرو</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <div class="category-icon">〰</div>
+            <h3>تیغه برف‌پاک‌کن</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <div class="category-icon">🛢</div>
+            <h3>فیلتر روغن</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <div class="category-icon">🛞</div>
+            <h3>لنت ترمز</h3>
+        </a>
+
+        <a href="#products" class="category">
+            <div class="category-icon">🔋</div>
+            <h3>باتری خودرو</h3>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- محصولات -->
+
+<section class="products section" id="products">
+
+    <div class="section-title">
+        <span>محصولات فروشگاه</span>
+        <h2>محصولات پرفروش</h2>
+        <p>چند محصول نمونه برای فروشگاه یدک‌چی</p>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <!-- محصول اول -->
+
+        <article class="product-card" data-name="کیت تسمه تایم پژو 206">
+
+            <div class="product-image">
+                <span class="badge">پرفروش</span>
+                <img
+                    src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=85"
+                    alt="قطعات خودرو"
+                >
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">قطعات موتور</span>
+                <h3>کیت تسمه تایم پژو ۲۰۶</h3>
+
+                <div class="rating">★★★★★</div>
+
+                <div class="product-bottom">
+                    <strong>۱,۹۹۰,۰۰۰ تومان</strong>
+                    <button onclick="addToCart('کیت تسمه تایم پژو ۲۰۶', 1990000)">
+                        افزودن +
+                    </button>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- محصول دوم -->
+
+        <article class="product-card" data-name="شمع خودرو ان جی کی">
+
+            <div class="product-image">
+                <span class="badge blue">پیشنهاد ویژه</span>
+                <img
+                    src="https://images.unsplash.com/photo-1635784063384-7f6a4b3b0a7f?auto=format&fit=crop&w=700&q=85"
+                    alt="قطعه خودرو"
+                >
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">سیستم احتراق</span>
+                <h3>شمع خودرو NGK</h3>
+
+                <div class="rating">★★★★★</div>
+
+                <div class="product-bottom">
+                    <strong>۳۴۰,۰۰۰ تومان</strong>
+                    <button onclick="addToCart('شمع خودرو NGK', 340000)">
+                        افزودن +
+                    </button>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- محصول سوم -->
+
+        <article class="product-card" data-name="تیغه برف پاک کن">
+
+            <div class="product-image">
+                <img
+                    src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=700&q=85"
+                    alt="تجهیزات خودرو"
+                >
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">لوازم جانبی</span>
+                <h3>تیغه برف‌پاک‌کن جفتی</h3>
+
+                <div class="rating">★★★★☆</div>
+
+                <div class="product-bottom">
+                    <strong>۵۹۰,۰۰۰ تومان</strong>
+                    <button onclick="addToCart('تیغه برف‌پاک‌کن جفتی', 590000)">
+                        افزودن +
+                    </button>
+                </div>
+            </div>
+
+        </article>
+
+        <!-- محصول چهارم -->
+
+        <article class="product-card" data-name="فیلتر روغن خودرو">
+
+            <div class="product-image">
+                <img
+                    src="https://images.unsplash.com/photo-1635335871109-3d9b3e8b6a5a?auto=format&fit=crop&w=700&q=85"
+                    alt="فیلتر و قطعات خودرو"
+                >
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">فیلترها</span>
+                <h3>فیلتر روغن خودرو</h3>
+
+                <div class="rating">★★★★★</div>
+
+                <div class="product-bottom">
+                    <strong>۲۸۰,۰۰۰ تومان</strong>
+                    <button onclick="addToCart('فیلتر روغن خودرو', 280000)">
+                        افزودن +
+                    </button>
+                </div>
+            </div>
+
+        </article>
+
+    </div>
+
+    <p id="noResult" class="no-result">
+        محصولی با این نام پیدا نشد.
+    </p>
+
+</section>
+
+<!-- مزایا -->
+
+<section class="benefits">
+
+    <div class="benefit">
+        <span>🚚</span>
+        <h3>ارسال سریع</h3>
+        <p>ارسال سفارش به سراسر کشور</p>
+    </div>
+
+    <div class="benefit">
+        <span>🛡</span>
+        <h3>خرید مطمئن</h3>
+        <p>تجربه خرید آسان و مطمئن</p>
+    </div>
+
+    <div class="benefit">
+        <span>☎</span>
+        <h3>پشتیبانی</h3>
+        <p>پاسخ‌گویی به سوالات مشتریان</p>
+    </div>
+
+</section>
+
+<!-- فوتر -->
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        <span>⚙</span>
+        <strong>یدک‌چی</strong>
+    </div>
+
+    <p>
+        فروشگاه نمونه لوازم یدکی خودرو
+    </p>
+
+    <div class="footer-links">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="about.html">درباره ما</a>
+        <a href="#products">محصولات</a>
+    </div>
+
+    <small>© 2026 یدک‌چی | پروژه آموزشی طراحی سایت</small>
+
+</footer>
+
+<script>
+    let cart = [];
+    let cartCount = 0;
+
+    function addToCart(name, price) {
+        cart.push({
+            name: name,
+            price: price
+        });
+
+        cartCount++;
+
+        document.getElementById("cartCount").textContent =
+            cartCount.toLocaleString("fa-IR");
+
+        alert(name + " به سبد خرید اضافه شد.");
+    }
+
+    function showCart() {
+        if (cart.length === 0) {
+            alert("سبد خرید شما خالی است.");
+            return;
+        }
+
+        let message = "محصولات سبد خرید:\n\n";
+        let total = 0;
+
+        cart.forEach(function(item) {
+            message += item.name + " - " +
+                item.price.toLocaleString("fa-IR") +
+                " تومان\n";
+
+            total += item.price;
+        });
+
+        message += "\nمجموع: " +
+            total.toLocaleString("fa-IR") +
+            " تومان";
+
+        alert(message);
+    }
+
+    function searchProducts() {
+        const input = document.getElementById("searchInput")
+            .value.trim().toLowerCase();
+
+        const products = document.querySelectorAll(".product-card");
+        let found = 0;
+
+        products.forEach(function(product) {
+            const name = product.dataset.name.toLowerCase();
+
+            if (name.includes(input)) {
+                product.style.display = "block";
+                found++;
+            } else {
+                product.style.display = "none";
+            }
+        });
+
+        document.getElementById("noResult").style.display =
+            found === 0 ? "block" : "none";
+    }
+
+    document.getElementById("searchInput")
+        .addEventListener("input", searchProducts);
+</script>
+
+</body>
+</html>
